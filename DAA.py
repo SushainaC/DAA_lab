@@ -102,7 +102,7 @@ print("Sorted array:", arr)'''
         return -1
     
 arr = [10, 20, 30, 40, 50]
-key =30
+key =45
 
 result= sequential_search(arr,key)
 if result != 3:
